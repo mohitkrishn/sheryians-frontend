@@ -39,6 +39,14 @@ body {
   height: initial;
 }
 
+body::-webkit-scrollbar {
+  display: none;
+  -ms-overflow-style: none;
+  /* IE and Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
+
 :root {
   --button-color: #24cfa4;
   --cta-color: #24cfa5;
@@ -120,6 +128,15 @@ main header nav .logo-name .name h4 {
 main header nav .mobile-menu {
   position: relative;
   z-index: 99;
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  align-items: center;
+  gap: 2.75rem;
+}
+main header nav .mobile-menu i {
+  font-size: 1.5rem;
+  color: #fff;
 }
 main header nav .mobile-menu .hamburger {
   display: flex;
@@ -213,6 +230,9 @@ main header nav .mob-links a {
   font-family: "newmachina", sans-serif;
 }
 main header nav .desktop-menu {
+  display: none;
+}
+main header nav .desktop-menu .bootcamp-annc {
   display: none;
 }
 main .hero {
@@ -709,6 +729,9 @@ main footer .bottom p {
   .menu-icon {
     display: none;
   }
+  .mobile-menu i {
+    display: none;
+  }
   main header nav .desktop-menu {
     display: flex;
   }
@@ -725,6 +748,91 @@ main footer .bottom p {
     font-size: 1.15rem;
     font-weight: 300;
     font-family: "newmachina", sans-serif;
+  }
+  main header nav .desktop-menu .links .bootcamp-annc {
+    position: relative;
+    width: -moz-fit-content;
+    width: fit-content;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+  }
+  main header nav .desktop-menu .links .bootcamp-annc h3 {
+    font-family: "helveticaDisplayM", sans-serif;
+    font-size: 1.1rem;
+  }
+  main header nav .desktop-menu .links .bootcamp-annc i {
+    font-size: 1.25rem;
+    color: #fff;
+    cursor: pointer;
+  }
+  main header nav .desktop-menu .links .bootcamp-annc .cont-bootcamp {
+    display: none;
+    width: -moz-max-content;
+    width: max-content;
+    position: absolute;
+    top: 5rem;
+    left: 0;
+    transform: translate(-20%, -50%);
+    background-color: #2c2c2c;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    cursor: pointer;
+  }
+  main header nav .desktop-menu .links .bootcamp-annc .cont-bootcamp .coder {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 0rem;
+    padding: 0.75rem 0.5rem;
+    border-radius: 0.3rem;
+  }
+  main header nav .desktop-menu .links .bootcamp-annc .cont-bootcamp .coder h2 {
+    font-family: "newmachina", sans-serif;
+    font-size: 0.85rem;
+    width: 100%;
+  }
+  main header nav .desktop-menu .links .bootcamp-annc .cont-bootcamp .coder p {
+    font-family: "newmachina", sans-serif;
+    font-size: 0.7rem;
+    line-height: 0.7rem;
+    max-width: 80%;
+  }
+  main header nav .desktop-menu .links .bootcamp-annc .cont-bootcamp .coder:hover {
+    background-color: rgba(35, 35, 35, 0.4823529412);
+  }
+  main header nav .desktop-menu .links .bootcamp-annc .cont-bootcamp .codex {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 0.25rem;
+    padding: 0.75rem 0.5rem;
+    border-radius: 0.3rem;
+  }
+  main header nav .desktop-menu .links .bootcamp-annc .cont-bootcamp .codex h2 {
+    font-family: "newmachina", sans-serif;
+    font-size: 0.85rem;
+    width: 100%;
+  }
+  main header nav .desktop-menu .links .bootcamp-annc .cont-bootcamp .codex p {
+    font-family: "newmachina", sans-serif;
+    font-size: 0.7rem;
+    line-height: 0.7rem;
+    max-width: 80%;
+  }
+  main header nav .desktop-menu .links .bootcamp-annc .cont-bootcamp .codex:hover {
+    background-color: rgba(35, 35, 35, 0.4823529412);
+  }
+  main header nav .desktop-menu .links .bootcamp-annc:hover .cont-bootcamp {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
   }
   main header nav .desktop-menu .links button {
     background-color: #24cfa5;

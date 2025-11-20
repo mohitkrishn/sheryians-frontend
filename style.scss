@@ -44,6 +44,14 @@ body {
     height: initial;
 }
 
+body::-webkit-scrollbar {
+    display: none;
+    -ms-overflow-style: none;
+    /* IE and Edge */
+    scrollbar-width: none;
+    /* Firefox */
+}
+
 :root {
     --button-color: #24cfa4;
     --cta-color: #24cfa5;
@@ -127,6 +135,12 @@ main {
             .mobile-menu {
                 position: relative;
                 z-index: 99;
+                @include displayFlex(row-reverse, center, center, 2.75rem);
+
+                i {
+                    font-size: 1.5rem;
+                    color: #fff;
+                }
 
                 .hamburger {
                     @include displayFlex(row, center, center);
@@ -237,6 +251,10 @@ main {
 
             .desktop-menu {
                 display: none;
+
+                .bootcamp-annc {
+                    display: none;
+                }
             }
         }
     }
@@ -680,12 +698,12 @@ main {
             }
         }
 
-        .bottom{
+        .bottom {
             width: 100%;
             padding: 1.5rem 3rem 0rem 3rem;
             @include displayFlex(row, center, center);
-            
-            p{
+
+            p {
                 max-width: 300px;
                 font-family: "helveticaDisplayM", sans-serif;
                 font-size: 1rem;
@@ -723,6 +741,12 @@ main {
         display: none;
     }
 
+    .mobile-menu {
+        i {
+            display: none;
+        }
+    }
+
     main header nav .desktop-menu {
         display: flex;
 
@@ -735,6 +759,89 @@ main {
                 font-size: 1.15rem;
                 font-weight: 300;
                 font-family: "newmachina", sans-serif;
+            }
+
+            .bootcamp-annc {
+                position: relative;
+                width: fit-content;
+                @include displayFlex(row, center, center, 1.5rem);
+
+                h3 {
+                    font-family: "helveticaDisplayM", sans-serif;
+                    font-size: 1.1rem;
+                }
+
+                i {
+                    font-size: 1.25rem;
+                    color: #fff;
+                    cursor: pointer;
+                }
+
+                .cont-bootcamp {
+                    display: none;
+                    width: max-content;
+                    position: absolute;
+                    top: 5rem;
+                    left: 0;
+                    transform: translate(-20%, -50%);
+                    background-color: #2c2c2c;
+                    border-radius: 0.5rem;
+                    padding: 1rem;
+                    cursor: pointer;
+
+                    .coder {
+                        @include displayFlex(column, center, start, 0rem);
+                        padding: 0.75rem 0.5rem;
+                        border-radius: 0.3rem;
+
+
+                        h2 {
+                            font-family: "newmachina", sans-serif;
+                            font-size: 0.85rem;
+                            width: 100%;
+                        }
+
+                        p {
+                            font-family: "newmachina", sans-serif;
+                            font-size: 0.7rem;
+                            line-height: 0.7rem;
+                            max-width: 80%;
+                        }
+
+                        &:hover {
+                            background-color: #2323237b;
+                        }
+                    }
+                    .codex {
+                        @include displayFlex(column, center, start, 0.25rem);
+                        padding: 0.75rem 0.5rem;
+                        border-radius: 0.3rem;
+
+
+                        h2 {
+                            font-family: "newmachina", sans-serif;
+                            font-size: 0.85rem;
+                            width: 100%;
+                        }
+
+                        p {
+                            font-family: "newmachina", sans-serif;
+                            font-size: 0.7rem;
+                            line-height: 0.7rem;
+                            max-width: 80%;
+                        }
+
+                        &:hover {
+                            background-color: #2323237b;
+                        }
+                    }
+
+
+                }
+
+                &:hover .cont-bootcamp {
+                    @include displayFlex(column, center, center, 0.5rem);
+                }
             }
 
             button {
@@ -804,7 +911,7 @@ main {
         }
     }
 
-    main .placement-companies{
+    main .placement-companies {
         background-color: #0c0c0c;
     }
 
@@ -814,7 +921,7 @@ main {
         align-items: center;
         gap: 0;
 
-        .socials{
+        .socials {
             padding-left: 3rem;
         }
     }
